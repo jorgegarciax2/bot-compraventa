@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 200.89743148206804,
+    "caja": 200.8426369615201,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -115,7 +115,7 @@
         "simbolo": "V",
         "cantidad": 0.35363531308273627,
         "precio_medio": 426.23299900817875,
-        "maximo_favorable": 431.3999938964844
+        "maximo_favorable": 431.9200134277344
       },
       "MAR": {
         "simbolo": "MAR",
@@ -144,15 +144,15 @@
     },
     "pnl_realizado": -41.38313679903944,
     "comisiones_pagadas": 4.401782516354439,
-    "coste_vida_pagado": 5.808219178082207,
+    "coste_vida_pagado": 5.863013698630152,
     "operaciones": 47
   },
   "vitales": {
     "vivo": true,
-    "ticks": 106,
-    "equity": 946.2259473467407,
+    "ticks": 107,
+    "equity": 950.1722856459749,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.05597190307000244,
+    "drawdown": 0.05203473114514212,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -264,7 +264,8 @@
     948.8819131183915,
     951.1523321405233,
     947.524479086637,
-    946.2259473467407
+    946.2259473467407,
+    950.1722856459749
   ],
   "operaciones": [
     {
@@ -738,5 +739,5 @@
       "realizado": null
     }
   ],
-  "guardado": 1796166599.375998
+  "guardado": 1796235275.3312213
 }
