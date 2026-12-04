@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 200.78784244097216,
+    "caja": 204.69389326822898,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -119,9 +119,9 @@
       },
       "MAR": {
         "simbolo": "MAR",
-        "cantidad": 0.35985527701263437,
-        "precio_medio": 430.44512599182127,
-        "maximo_favorable": 430.44512599182127
+        "cantidad": 0.0,
+        "precio_medio": 0.0,
+        "maximo_favorable": 0.0
       },
       "RSG": {
         "simbolo": "RSG",
@@ -140,19 +140,25 @@
         "cantidad": 1.0793865074261602,
         "precio_medio": 128.65429133605957,
         "maximo_favorable": 130.97999572753906
+      },
+      "PG": {
+        "simbolo": "PG",
+        "cantidad": 0.8429202259523455,
+        "precio_medio": 176.06798572540282,
+        "maximo_favorable": 176.06798572540282
       }
     },
-    "pnl_realizado": -41.38313679903944,
-    "comisiones_pagadas": 4.401782516354439,
-    "coste_vida_pagado": 5.917808219178098,
-    "operaciones": 47
+    "pnl_realizado": -43.76056392681832,
+    "comisiones_pagadas": 4.702866978785937,
+    "coste_vida_pagado": 5.972602739726043,
+    "operaciones": 49
   },
   "vitales": {
     "vivo": true,
-    "ticks": 108,
-    "equity": 941.8921236861925,
+    "ticks": 109,
+    "equity": 943.5688869198419,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.06029566032287592,
+    "drawdown": 0.05862279179828844,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -266,7 +272,8 @@
     947.524479086637,
     946.2259473467407,
     950.1722856459749,
-    941.8921236861925
+    941.8921236861925,
+    943.5688869198419
   ],
   "operaciones": [
     {
@@ -738,7 +745,27 @@
       "comision": 0.13886770619061703,
       "motivo": "subir exposición 0%→15%",
       "realizado": null
+    },
+    {
+      "ts": 1796394600,
+      "simbolo": "MAR",
+      "lado": "venta",
+      "cantidad": 0.35985527701263437,
+      "precio": 424.2627686004639,
+      "comision": 0.15267319612086713,
+      "motivo": "bajar exposición 16%→0%",
+      "realizado": -2.37742712777888
+    },
+    {
+      "ts": 1796394600,
+      "simbolo": "PG",
+      "lado": "compra",
+      "cantidad": 0.8429202259523455,
+      "precio": 176.06798572540282,
+      "comision": 0.1484112663106309,
+      "motivo": "subir exposición 0%→16%",
+      "realizado": null
     }
   ],
-  "guardado": 1796327914.4755697
+  "guardado": 1796412410.8779752
 }
