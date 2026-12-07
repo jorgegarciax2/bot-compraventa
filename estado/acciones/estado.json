@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 204.5843042271331,
+    "caja": 235.28650875071423,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -113,9 +113,9 @@
       },
       "V": {
         "simbolo": "V",
-        "cantidad": 0.35363531308273627,
-        "precio_medio": 426.23299900817875,
-        "maximo_favorable": 431.9200134277344
+        "cantidad": 0.0,
+        "precio_medio": 0.0,
+        "maximo_favorable": 0.0
       },
       "MAR": {
         "simbolo": "MAR",
@@ -139,26 +139,32 @@
         "simbolo": "DIS",
         "cantidad": 1.0793865074261602,
         "precio_medio": 128.65429133605957,
-        "maximo_favorable": 130.97999572753906
+        "maximo_favorable": 132.94000244140625
       },
       "PG": {
         "simbolo": "PG",
         "cantidad": 0.8429202259523455,
         "precio_medio": 176.06798572540282,
-        "maximo_favorable": 176.06798572540282
+        "maximo_favorable": 176.77000427246094
+      },
+      "LH": {
+        "simbolo": "LH",
+        "cantidad": 0.3178308620219223,
+        "precio_medio": 384.5221515655517,
+        "maximo_favorable": 384.5221515655517
       }
     },
-    "pnl_realizado": -43.76056392681832,
-    "comisiones_pagadas": 4.702866978785937,
-    "coste_vida_pagado": 6.082191780821934,
-    "operaciones": 49
+    "pnl_realizado": -41.39938502763798,
+    "comisiones_pagadas": 4.978325450098586,
+    "coste_vida_pagado": 6.1369863013698795,
+    "operaciones": 51
   },
   "vitales": {
     "vivo": true,
-    "ticks": 111,
-    "equity": 944.9324525317921,
+    "ticks": 112,
+    "equity": 948.9088250461308,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.0572623934142682,
+    "drawdown": 0.053295257036406585,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -275,7 +281,8 @@
     941.8921236861925,
     943.5688869198419,
     941.8517201033495,
-    944.9324525317921
+    944.9324525317921,
+    948.9088250461308
   ],
   "operaciones": [
     {
@@ -767,7 +774,27 @@
       "comision": 0.1484112663106309,
       "motivo": "subir exposición 0%→16%",
       "realizado": null
+    },
+    {
+      "ts": 1796653800,
+      "simbolo": "V",
+      "lado": "venta",
+      "cantidad": 0.35363531308273627,
+      "precio": 433.3432175598145,
+      "comision": 0.1532454644140453,
+      "motivo": "bajar exposición 16%→0%",
+      "realizado": 2.361178899180338
+    },
+    {
+      "ts": 1796653800,
+      "simbolo": "LH",
+      "lado": "compra",
+      "cantidad": 0.3178308620219223,
+      "precio": 384.5221515655517,
+      "comision": 0.12221300689860357,
+      "motivo": "subir exposición 0%→13%",
+      "realizado": null
     }
   ],
-  "guardado": 1796467116.9984756
+  "guardado": 1796681267.8260667
 }

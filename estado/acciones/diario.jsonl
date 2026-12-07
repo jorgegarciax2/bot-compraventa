@@ -48,3 +48,5 @@
 {"ts": 1796049000, "tipo": "operacion", "simbolo": "DIS", "lado": "compra", "cantidad": 1.0793865074261602, "precio": 128.65429133605957, "comision": 0.13886770619061703, "motivo": "subir exposición 0%→15%", "realizado": null}
 {"ts": 1796394600, "tipo": "operacion", "simbolo": "MAR", "lado": "venta", "cantidad": 0.35985527701263437, "precio": 424.2627686004639, "comision": 0.15267319612086713, "motivo": "bajar exposición 16%→0%", "realizado": -2.37742712777888}
 {"ts": 1796394600, "tipo": "operacion", "simbolo": "PG", "lado": "compra", "cantidad": 0.8429202259523455, "precio": 176.06798572540282, "comision": 0.1484112663106309, "motivo": "subir exposición 0%→16%", "realizado": null}
+{"ts": 1796653800, "tipo": "operacion", "simbolo": "V", "lado": "venta", "cantidad": 0.35363531308273627, "precio": 433.3432175598145, "comision": 0.1532454644140453, "motivo": "bajar exposición 16%→0%", "realizado": 2.361178899180338}
+{"ts": 1796653800, "tipo": "operacion", "simbolo": "LH", "lado": "compra", "cantidad": 0.3178308620219223, "precio": 384.5221515655517, "comision": 0.12221300689860357, "motivo": "subir exposición 0%→13%", "realizado": null}
