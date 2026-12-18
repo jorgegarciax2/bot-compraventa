@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 267.9119840217358,
+    "caja": 267.85718950118786,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -151,26 +151,26 @@
         "simbolo": "LH",
         "cantidad": 0.3178308620219223,
         "precio_medio": 384.5221515655517,
-        "maximo_favorable": 385.3349914550781
+        "maximo_favorable": 385.44500732421875
       },
       "HDB": {
         "simbolo": "HDB",
         "cantidad": 3.9606343947891367,
         "precio_medio": 28.91945318698883,
-        "maximo_favorable": 28.91945318698883
+        "maximo_favorable": 29.024999618530273
       }
     },
     "pnl_realizado": -49.71747975592632,
     "comisiones_pagadas": 5.240840147213967,
-    "coste_vida_pagado": 6.684931506849334,
+    "coste_vida_pagado": 6.739726027397279,
     "operaciones": 53
   },
   "vitales": {
     "vivo": true,
-    "ticks": 122,
-    "equity": 919.3192351431635,
+    "ticks": 123,
+    "equity": 928.1977105679396,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.0828161175912917,
+    "drawdown": 0.07395826468375599,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -298,7 +298,8 @@
     920.4850503939854,
     915.0336800887408,
     917.6710535991397,
-    919.3192351431635
+    919.3192351431635,
+    928.1977105679396
   ],
   "operaciones": [
     {
@@ -832,5 +833,5 @@
       "realizado": null
     }
   ],
-  "guardado": 1797583583.4734712
+  "guardado": 1797608653.996705
 }
