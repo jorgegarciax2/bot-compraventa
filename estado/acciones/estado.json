@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 268.0215730628317,
+    "caja": 267.96677854228375,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -162,15 +162,15 @@
     },
     "pnl_realizado": -49.71747975592632,
     "comisiones_pagadas": 5.240840147213967,
-    "coste_vida_pagado": 6.575342465753443,
+    "coste_vida_pagado": 6.630136986301388,
     "operaciones": 53
   },
   "vitales": {
     "vivo": true,
-    "ticks": 120,
-    "equity": 915.0336800887408,
+    "ticks": 121,
+    "equity": 917.6710535991397,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.08709171835415364,
+    "drawdown": 0.08446047081449692,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -296,7 +296,8 @@
     923.3895856832555,
     924.6428239624281,
     920.4850503939854,
-    915.0336800887408
+    915.0336800887408,
+    917.6710535991397
   ],
   "operaciones": [
     {
@@ -830,5 +831,5 @@
       "realizado": null
     }
   ],
-  "guardado": 1797518235.310176
+  "guardado": 1797560140.6388905
 }
