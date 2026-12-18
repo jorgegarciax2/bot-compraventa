@@ -1,5 +1,5 @@
 {
-  "generado": 1797475198.2091336,
+  "generado": 1797557886.2199624,
   "ejercicio": 2024,
   "universo": 4386,
   "grandes": 1126,
@@ -254,7 +254,7 @@
       "rsi": 48.23901797785511,
       "impulso": 0.9833827925836669,
       "volatilidad": 0.026661879285896115,
-      "volumen_relativo": 0.5002035857018001,
+      "volumen_relativo": 0.5111790594599922,
       "obv_acompana": true,
       "soporte": 83.60333251953125,
       "resistencia": 91.64500045776367
@@ -392,7 +392,7 @@
       "rsi": 43.20184531464175,
       "impulso": -1.1689752437966217,
       "volatilidad": 0.029289747487607296,
-      "volumen_relativo": 1.2158384469229488,
+      "volumen_relativo": 1.22645787531069,
       "obv_acompana": true,
       "soporte": 75.94333267211914,
       "resistencia": 80.31666564941406
