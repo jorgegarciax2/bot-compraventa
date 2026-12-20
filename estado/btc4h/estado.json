@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "EUR",
-    "caja": 994.9271854425489,
+    "caja": 994.9180530224576,
     "capital_inicial": 1000.0,
     "posiciones": {
       "BTC-EUR": {
@@ -36,15 +36,15 @@
     },
     "pnl_realizado": 2.296754949251877,
     "comisiones_pagadas": 7.585414170097721,
-    "coste_vida_pagado": 3.5799086757990555,
+    "coste_vida_pagado": 3.5890410958903796,
     "operaciones": 8
   },
   "vitales": {
     "vivo": true,
-    "ticks": 392,
-    "equity": 994.9271854425489,
+    "ticks": 393,
+    "equity": 994.9180530224576,
     "equity_maximo": 1087.7032127035504,
-    "drawdown": 0.08529535095368646,
+    "drawdown": 0.08530374701245014,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -441,7 +441,8 @@
     994.9545827028228,
     994.9454502827315,
     994.9363178626402,
-    994.9271854425489
+    994.9271854425489,
+    994.9180530224576
   ],
   "operaciones": [
     {
@@ -525,5 +526,5 @@
       "realizado": -31.664126564239496
     }
   ],
-  "guardado": 1797792575.1653185
+  "guardado": 1797805185.8847167
 }
