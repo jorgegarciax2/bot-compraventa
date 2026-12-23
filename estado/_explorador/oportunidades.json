@@ -1,7 +1,7 @@
 {
-  "generado": 1797909957.5154855,
+  "generado": 1797993710.4109113,
   "ejercicio": 2024,
-  "universo": 4386,
+  "universo": 4387,
   "grandes": 1125,
   "aptas": 655,
   "analizadas": 200,
@@ -47,7 +47,7 @@
       "rsi": 65.94544282577687,
       "impulso": 6.630388225838002,
       "volatilidad": 0.02652518385743632,
-      "volumen_relativo": 0.6405452206885416,
+      "volumen_relativo": 0.7348675089227549,
       "obv_acompana": true,
       "soporte": 986.6399841308594,
       "resistencia": null
@@ -93,7 +93,7 @@
       "rsi": 59.40420742919215,
       "impulso": 6.3534221225929794,
       "volatilidad": 0.017604891667775412,
-      "volumen_relativo": 0.7793992684819152,
+      "volumen_relativo": 0.8093988990283371,
       "obv_acompana": true,
       "soporte": 373.0500030517578,
       "resistencia": null
@@ -116,7 +116,7 @@
       "rsi": 53.30786321849456,
       "impulso": 5.487959713453292,
       "volatilidad": 0.013773082300541726,
-      "volumen_relativo": 0.6610477607007106,
+      "volumen_relativo": 0.6789861000893848,
       "obv_acompana": true,
       "soporte": 170.7550048828125,
       "resistencia": null
@@ -139,7 +139,7 @@
       "rsi": 54.29270674542683,
       "impulso": 4.466608466562637,
       "volatilidad": 0.014436789889613591,
-      "volumen_relativo": 0.6403969892149519,
+      "volumen_relativo": 0.658519272099208,
       "obv_acompana": true,
       "soporte": 188.25800170898438,
       "resistencia": null
@@ -300,7 +300,7 @@
       "rsi": 48.0906921603194,
       "impulso": 1.4761999464281208,
       "volatilidad": 0.026097548499255874,
-      "volumen_relativo": 0.6455925624996176,
+      "volumen_relativo": 0.6491629364045223,
       "obv_acompana": true,
       "soporte": 83.60333251953125,
       "resistencia": 91.64500045776367
