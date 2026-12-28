@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 267.36403881625637,
+    "caja": 308.40229565655955,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -149,28 +149,34 @@
       },
       "LH": {
         "simbolo": "LH",
-        "cantidad": 0.3178308620219223,
-        "precio_medio": 384.5221515655517,
-        "maximo_favorable": 385.44500732421875
+        "cantidad": 0.0,
+        "precio_medio": 0.0,
+        "maximo_favorable": 0.0
       },
       "HDB": {
         "simbolo": "HDB",
         "cantidad": 3.9606343947891367,
         "precio_medio": 28.91945318698883,
         "maximo_favorable": 29.024999618530273
+      },
+      "REGN": {
+        "simbolo": "REGN",
+        "cantidad": 0.07712436082926977,
+        "precio_medio": 1039.8646431884765,
+        "maximo_favorable": 1039.8646431884765
       }
     },
-    "pnl_realizado": -49.71747975592632,
-    "comisiones_pagadas": 5.240840147213967,
-    "coste_vida_pagado": 7.232876712328788,
-    "operaciones": 53
+    "pnl_realizado": -50.55834044285598,
+    "comisiones_pagadas": 5.44253268302036,
+    "coste_vida_pagado": 7.2876712328767335,
+    "operaciones": 55
   },
   "vitales": {
     "vivo": true,
-    "ticks": 132,
-    "equity": 936.7853169359944,
+    "ticks": 133,
+    "equity": 935.2352512815264,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.06539060521558038,
+    "drawdown": 0.06693707044833708,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -308,7 +314,8 @@
     932.2245208491929,
     935.9459662981265,
     932.114931808097,
-    936.7853169359944
+    936.7853169359944,
+    935.2352512815264
   ],
   "operaciones": [
     {
@@ -840,7 +847,27 @@
       "comision": 0.11453938097088227,
       "motivo": "subir exposición 0%→12%",
       "realizado": null
+    },
+    {
+      "ts": 1798468200,
+      "simbolo": "LH",
+      "lado": "venta",
+      "cantidad": 0.3178308620219223,
+      "precio": 382.25878720092777,
+      "comision": 0.12149363985152542,
+      "motivo": "bajar exposición 13%→0%",
+      "realizado": -0.8408606869296591
+    },
+    {
+      "ts": 1798468200,
+      "simbolo": "REGN",
+      "lado": "compra",
+      "cantidad": 0.07712436082926977,
+      "precio": 1039.8646431884765,
+      "comision": 0.08019889595486791,
+      "motivo": "subir exposición 0%→9%",
+      "realizado": null
     }
   ],
-  "guardado": 1798189057.650396
+  "guardado": 1798490885.3201566
 }
