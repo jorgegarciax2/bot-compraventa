@@ -8,3 +8,4 @@
 {"ts": 1792598400, "tipo": "operacion", "simbolo": "BTC-EUR", "lado": "compra", "cantidad": 0.013020934138321961, "precio": 75143.05275, "comision": 0.978432740810203, "motivo": "subir exposición 0%→95%", "realizado": null}
 {"ts": 1792670400, "tipo": "operacion", "simbolo": "BTC-EUR", "lado": "venta", "cantidad": 0.013020934138321961, "precio": 72784.05070703126, "comision": 0.94771633057654, "motivo": "bajar exposición 95%→0%", "realizado": -31.664126564239496}
 {"ts": 1798185600, "tipo": "operacion", "simbolo": "BTC-EUR", "lado": "compra", "cantidad": 0.018007288514599155, "precio": 46793.2443046875, "comision": 0.8426194507286314, "motivo": "subir exposición 0%→85%", "realizado": null}
+{"ts": 1798617600, "tipo": "operacion", "simbolo": "BTC-EUR", "lado": "compra", "cantidad": 0.0021620407816828947, "precio": 45940.798763671875, "comision": 0.0993258804701457, "motivo": "subir exposición 85%→95%", "realizado": null}
