@@ -24,7 +24,7 @@
   },
   "cartera": {
     "divisa": "USD",
-    "caja": 308.18311757436777,
+    "caja": 281.1877570103979,
     "capital_inicial": 1000.0,
     "posiciones": {
       "HPQ": {
@@ -143,8 +143,8 @@
       },
       "PG": {
         "simbolo": "PG",
-        "cantidad": 0.8429202259523455,
-        "precio_medio": 176.06798572540282,
+        "cantidad": 0.9989719809582307,
+        "precio_medio": 175.50534153469167,
         "maximo_favorable": 177.07000732421875
       },
       "LH": {
@@ -167,16 +167,16 @@
       }
     },
     "pnl_realizado": -50.55834044285598,
-    "comisiones_pagadas": 5.44253268302036,
-    "coste_vida_pagado": 7.506849315068515,
-    "operaciones": 55
+    "comisiones_pagadas": 5.469446335411391,
+    "coste_vida_pagado": 7.561643835616461,
+    "operaciones": 56
   },
   "vitales": {
     "vivo": true,
-    "ticks": 137,
-    "equity": 931.7171719659779,
+    "ticks": 138,
+    "equity": 926.2353414910356,
     "equity_maximo": 1002.3281620789578,
-    "drawdown": 0.07044697812992073,
+    "drawdown": 0.07591607565938874,
     "causa_muerte": null,
     "detalle_muerte": null,
     "ts_muerte": null
@@ -319,7 +319,8 @@
     936.3919688536361,
     935.278441865066,
     935.7841662190993,
-    931.7171719659779
+    931.7171719659779,
+    926.2353414910356
   ],
   "operaciones": [
     {
@@ -871,7 +872,17 @@
       "comision": 0.08019889595486791,
       "motivo": "subir exposición 0%→9%",
       "realizado": null
+    },
+    {
+      "ts": 1798727400,
+      "simbolo": "PG",
+      "lado": "compra",
+      "cantidad": 0.15605175500588517,
+      "precio": 172.46619488525388,
+      "comision": 0.02691365239103088,
+      "motivo": "subir exposición 16%→19%",
+      "realizado": null
     }
   ],
-  "guardado": 1798648480.4551136
+  "guardado": 1798742460.6068716
 }
